@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="apply.css">
+    <link rel="stylesheet" href="dark.css">
+    <title>Apply — StudentHub</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-bar">
+            <h3 class="logo">🎓StudentHub</h3>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="nav-menu" id="navMenu">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-two" id="navAuth">
+                <a href="login.html" class="login">Login</a>
+                <a href="signup.html" class="signup">SignUp</a>
+            </div>
+        </div>
+    </nav>
+    <hr>
+
+    <div class="apply-page" id="applyRoot">
+        <div class="apply-message">Loading...</div>
+
+        <!-- filled in by apply.js once we know who is applying to what -->
+        <div class="apply-wrap" id="applyWrap" hidden>
+            <aside class="apply-side">
+                <div class="apply-summary" id="applySummary"></div>
+
+                <div class="apply-next">
+                    <div class="apply-next-title">What happens next</div>
+                    <div class="apply-next-item"><span>1</span>
+                        <div>You send your details and CV.</div>
+                    </div>
+                    <div class="apply-next-item"><span>2</span>
+                        <div>The organization reviews your application.</div>
+                    </div>
+                    <div class="apply-next-item"><span>3</span>
+                        <div>They contact you by email or phone if you are selected.</div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="auth-card apply-card">
+                <span class="eyebrow">Application</span>
+                <h2 class="apply-heading">Tell them about yourself</h2>
+                <div class="apply-intro">Check your details. The organization will see exactly what you send here.</div>
+
+                <form>
+                    <div class="apply-block">
+                        <div class="apply-block-title"><span>1</span>Personal details</div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullname" class="control-label">Full name</label>
+                                <input type="text" class="form-control" id="fullname" placeholder="Full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="control-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="you@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="control-label">Phone number</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="e.g. 08012345678">
+                        </div>
+                    </div>
+
+                    <div class="apply-block">
+                        <div class="apply-block-title"><span>2</span>Education</div>
+                        <div class="form-group">
+                            <label for="institution" class="control-label">Institution</label>
+                            <input type="text" class="form-control" id="institution"
+                                placeholder="e.g. University of Ibadan">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="course" class="control-label">Course of study</label>
+                                <input type="text" class="form-control" id="course" placeholder="e.g. Computer Science">
+                            </div>
+                            <div class="form-group">
+                                <label for="level" class="control-label">Level</label>
+                                <input type="text" class="form-control" id="level"
+                                    placeholder="e.g. 300 Level, ND 2, HND 1">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="apply-block">
+                        <div class="apply-block-title"><span>3</span>Your CV</div>
+                        <div class="form-group">
+                            <div class="dropzone" id="dropzone">
+                                <input type="file" class="form-control" id="cv" accept=".pdf,.doc,.docx"
+                                    aria-label="CV or resume">
+                                <div class="dz-icon">📄</div>
+                                <div class="dz-text">
+                                    <div class="dz-main" id="dzMain">Click to choose your CV, or drop it here</div>
+                                    <div class="dz-sub" id="dzSub">PDF or Word, up to 500 KB</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="apply-block">
+                        <div class="apply-block-title"><span>4</span>Why you? <em>(optional)</em></div>
+                        <div class="form-group">
+                            <textarea class="form-control" id="message" rows="5" maxlength="1500"
+                                aria-label="Why are you a good fit?"
+                                placeholder="Tell the organization a little about yourself and why you want this opportunity..."></textarea>
+                            <div class="char-count"><span id="msgCount">0</span> / 1500</div>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <label><input type="checkbox"> I confirm the information above is correct</label>
+                    </div>
+
+                    <button type="submit" class="btn-signin">Submit application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h3>StudentHub</h3>
+                <p>Connecting Nigerian students to real SIWES and internship opportunities all in one place.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="termsofservice.html">Terms of Service</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 StudentHub. Built for Nigerian tertiary students.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+    <script src="opportunities.js"></script>
+    <script src="nav.js"></script>
+    <script src="apply.js"></script>
+</body>
+
+</html>

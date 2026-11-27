@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="dark.css">
+    <title>Admin Dashboard — StudentHub</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-bar">
+            <h3 class="logo">🎓StudentHub</h3>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="nav-menu" id="navMenu">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-two" id="navAuth">
+                <a href="login.html" class="login">Login</a>
+                <a href="signup.html" class="signup">SignUp</a>
+            </div>
+        </div>
+    </nav>
+    <hr>
+
+    <div class="admin-page" id="adminRoot">
+        <div class="admin-header">
+            <span class="auth-tag">Admin</span>
+            <h2 class="admin-title">Admin Dashboard</h2>
+            <div class="admin-sub">Verify organizations and review listings before students can see them.</div>
+        </div>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Pending organizations <span class="admin-count" id="orgCount">0</span></h4>
+            <div class="admin-list" id="orgList"></div>
+        </section>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Waiting for more information <span class="admin-count" id="infoCount">0</span>
+            </h4>
+            <div class="admin-list" id="infoList"></div>
+        </section>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Pending listings <span class="admin-count" id="pendingCount">0</span></h4>
+            <div class="admin-list" id="pendingList"></div>
+        </section>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Published listings <span class="admin-count" id="publishedCount">0</span></h4>
+            <div class="admin-list" id="publishedList"></div>
+        </section>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Student reviews <span class="admin-count" id="reviewCount">0</span></h4>
+            <div class="admin-note">Remove reviews that are abusive, fake or not about the company.</div>
+            <div class="admin-list" id="reviewList"></div>
+        </section>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Expired and removed listings <span class="admin-count" id="closedCount">0</span>
+            </h4>
+            <div class="admin-sub">Expired listings are deleted for good 60 days after their deadline.</div>
+            <div class="admin-list" id="closedList"></div>
+        </section>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Verified organizations <span class="admin-count" id="verifiedOrgCount">0</span>
+            </h4>
+            <div class="admin-list" id="verifiedOrgList"></div>
+        </section>
+
+        <section class="admin-section">
+            <h4 class="admin-heading">Rejected organizations <span class="admin-count" id="rejectedOrgCount">0</span>
+            </h4>
+            <div class="admin-list" id="rejectedOrgList"></div>
+        </section>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="opportunities.js"></script>
+    <script src="nav.js"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>

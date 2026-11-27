@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="styles.css">
+
+    <title>My Profile — StudentHub</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-bar">
+            <h3 class="logo">🎓StudentHub</h3>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="nav-menu" id="navMenu">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-two" id="navAuth">
+                <a href="login.html" class="login">Login</a>
+                <a href="signup.html" class="signup">SignUp</a>
+            </div>
+        </div>
+    </nav>
+    <hr>
+
+    <div class="pf-page">
+        <div class="pf-message" id="pfMessage" hidden></div>
+
+        <div class="pf-grid" id="pfRoot" hidden>
+            <!-- left: who you are -->
+            <aside class="pf-side">
+                <div class="pf-card pf-id">
+                    <div class="pf-avatar" id="pfAvatar"></div>
+                    <div class="pf-name" id="pfName"></div>
+                    <div class="pf-email" id="pfEmail"></div>
+                    <div class="pf-badges" id="pfBadges"></div>
+                    <div class="pf-since" id="pfSince"></div>
+                    <div class="pf-org" id="pfOrg" hidden></div>
+                    <button type="button" class="pf-btn pf-logout" id="pfLogout">Log out</button>
+                </div>
+            </aside>
+
+            <!-- right: details, password, activity -->
+            <div class="pf-main">
+                <div class="pf-card">
+                    <h2 class="pf-heading">Account details</h2>
+                    <form id="detailsForm">
+                        <div class="form-group">
+                            <label for="pfFullname" class="control-label">Full name</label>
+                            <input type="text" class="form-control" id="pfFullname">
+                        </div>
+                        <div class="form-group">
+                            <label for="pfEmailInput" class="control-label">Email</label>
+                            <input type="email" class="form-control" id="pfEmailInput" disabled>
+                            <div class="pf-hint">Your email is your login, so it can't be changed here.</div>
+                        </div>
+                        <button type="submit" class="btn-signin">Save changes</button>
+                    </form>
+                </div>
+
+                <div class="pf-card">
+                    <h2 class="pf-heading">Change password</h2>
+                    <form id="passwordForm">
+                        <div class="form-group">
+                            <label for="pfCurrent" class="control-label">Current password</label>
+                            <input type="password" class="form-control" id="pfCurrent" autocomplete="current-password">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pfNew" class="control-label">New password</label>
+                                <input type="password" class="form-control" id="pfNew" autocomplete="new-password">
+                            </div>
+                            <div class="form-group">
+                                <label for="pfConfirm" class="control-label">Confirm new password</label>
+                                <input type="password" class="form-control" id="pfConfirm" autocomplete="new-password">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-signin">Update password</button>
+                    </form>
+                </div>
+
+                <div class="pf-card" id="pfActivity"></div>
+
+                <div class="pf-card pf-danger">
+                    <h2 class="pf-heading">Delete account</h2>
+                    <div class="pf-hint">This permanently removes your account and everything connected to it on this
+                        device. It can't be undone.</div>
+                    <button type="button" class="pf-btn pf-delete" id="pfDelete">Delete my account</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h3>StudentHub</h3>
+                <p>Connecting Nigerian students to real SIWES and internship opportunities all in one place.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="termsofservice.html">Terms of Service</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 StudentHub. Built for Nigerian tertiary students.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+    <script src="opportunities.js"></script>
+    <script src="nav.js"></script>
+    <script src="profile.js"></script>
+</body>
+
+</html>

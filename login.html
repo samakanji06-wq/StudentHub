@@ -4,51 +4,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - StudentHub</title>
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="styles.css">
+
+    <title>Login — StudentHub</title>
 </head>
 
 <body>
-    <main>
-        <div class="auth-card">
-            <div class="auth-blob"></div>
-            <span class="auth-tag">For Nigerian Students</span>
-            <h2 class="auth-title">Welcome Back!</h2>
-            <p class="auth-subtitle">Login to continue finding opportunities</p>
-
-            <form>
-                <div class="form-group">
-                    <label for="email" class="control-label">Email</label>
-                    <input type="email" class="form-control" id="email" placeholder="Email">
-                </div>
-
-                <div class="form-group">
-                    <label for="password" class="control-label">Password</label>
-                    <div class="password-wrapper">
-                        <input type="password" class="form-control" id="password" placeholder="Password">
-                        <button type="button" class="toggle-password" id="toggleBtn">
-                            <svg id="eye-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
-                                viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                                <circle cx="12" cy="12" r="3"></circle>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="form-group checkbox">
-                    <label><input type="checkbox"> Remember me</label>
-                </div>
-
-                <button type="submit" class="btn-signin">Sign in</button>
-            </form>
-
-            <p class="auth-switch">Don't have an account? <a href="signup.html">Sign up</a></p>
+    <nav>
+        <div class="nav-bar">
+            <h3 class="logo">🎓StudentHub</h3>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
-    </main>
 
+        <div class="nav-menu" id="navMenu">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
 
+            <div class="nav-two" id="navAuth">
+                <a href="login.html" class="login">Login</a>
+                <a href="signup.html" class="signup">SignUp</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="auth-page">
+        <div class="auth-split">
+            <div class="auth-aside">
+                <span class="eyebrow">The StudentHub idea</span>
+                <blockquote>“Every great career starts with a first opportunity.”</blockquote>
+                <small>Making it easier for Nigerian students to find their place in the world of work.</small>
+            </div>
+
+            <div class="auth-card">
+                <span class="auth-tag">Welcome back</span>
+                <h2 class="auth-title">Pick up where you left off.</h2>
+                <p class="auth-subtitle">Sign in to your StudentHub account.</p>
+
+                <form>
+                    <div class="form-group">
+                        <label for="email" class="control-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="you@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="control-label">Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" class="form-control" id="password" placeholder="Password">
+                            <button type="button" class="toggle-password" id="toggleBtn" aria-label="Show password">
+                                <svg id="eye-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <label><input type="checkbox"> Keep me signed in on this device</label>
+                    </div>
+                    <div class="forgot"><a href="forgot.html">Forgot your password? Click here to reset it</a></div>
+                    <button type="submit" class="btn-signin">Sign in</button>
+                </form>
+
+                <p class="auth-switch">New to StudentHub? <a href="signup.html">Create an account</a></p>
+
+            </div>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+    <script src="nav.js"></script>
+    <script src="login.js"></script>
 </body>
 
 </html>

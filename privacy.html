@@ -4,83 +4,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="styles.css">
+
     <title>Privacy Policy — StudentHub</title>
 </head>
 
 <body>
     <nav>
-        <h3>StudentHub</h3>
-        <div class="navi">
+        <div class="nav-bar">
+            <h3 class="logo">🎓StudentHub</h3>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="nav-menu" id="navMenu">
             <div class="nav-links">
                 <a href="index.html">Home</a>
-                <a href="find-opportunities.html">Find Opportunities</a>
+                <a href="find.html">Find Opportunities</a>
                 <a href="saved.html">Saved</a>
-                <a href="post-opportunity.html">Post Opportunities</a>
-                <a href="#about">About</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+                <a href="index.html#about">About</a>
                 <a href="contact.html">Contact</a>
             </div>
-            <div class="nav-two">
+
+            <div class="nav-two" id="navAuth">
                 <a href="login.html" class="login">Login</a>
                 <a href="signup.html" class="signup">SignUp</a>
             </div>
         </div>
     </nav>
-    <hr>
 
-    <div class="legal-page">
+    <div class="page-head">
+        <span class="eyebrow">Legal</span>
         <h1>Privacy Policy</h1>
-        <p class="legal-updated">Last updated: January 2026</p>
-
-        <div class="legal-block">
-            <h3>1. Information We Collect</h3>
-            <p>We collect information you provide directly, such as your name, email address, course of study, and
-                location, when you create an account, apply for opportunities, or post a listing.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>2. How We Use Your Information</h3>
-            <p>We use your information to match you with relevant opportunities, communicate updates, improve the
-                platform, and allow organizations to review applicants where applicable.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>3. Sharing Your Information</h3>
-            <p>We do not sell your personal information. Information may be shared with organizations when you apply to
-                their listed opportunities, or as required by law.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>4. Data Security</h3>
-            <p>We take reasonable measures to protect your information from unauthorized access, alteration, or
-                disclosure. However, no method of transmission over the internet is 100% secure.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>5. Cookies</h3>
-            <p>StudentHub may use cookies to improve your browsing experience and remember your preferences. You can
-                disable cookies through your browser settings.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>6. Your Rights</h3>
-            <p>You may access, update, or request deletion of your personal information at any time by contacting us or
-                through your account settings.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>7. Changes to This Policy</h3>
-            <p>We may update this Privacy Policy periodically. Continued use of the platform after changes are posted
-                constitutes acceptance of the updated policy.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>8. Contact Us</h3>
-            <p>For questions about this Privacy Policy, please reach out via our <a href="contact.html">Contact
-                    page</a>.</p>
-        </div>
+        <p>Last updated: November 2026</p>
     </div>
 
+    <div class="legal">
+        <h2>1. Who we are</h2>
+        <p>StudentHub connects Nigerian students with SIWES, internship, scholarship and grant opportunities. This
+            policy explains what information we collect, why, and the choices you have. We aim to follow the Nigeria
+            Data Protection Act 2023.</p>
+
+        <h2>2. What we collect</h2>
+        <ul>
+            <li><strong>Account details:</strong> your name, email address and a protected (hashed) version of your
+                password.</li>
+            <li><strong>Organization details:</strong> organization name and CAC registration number, for verification.
+            </li>
+            <li><strong>Your activity:</strong> opportunities you save, and listings you post.</li>
+            <li><strong>Messages:</strong> anything you send through the contact form.</li>
+        </ul>
+
+        <h2>3. How we use it</h2>
+        <ul>
+            <li>To create and secure your account and keep you signed in.</li>
+            <li>To show you opportunities and remember the ones you saved.</li>
+            <li>To verify organizations and screen listings so students are protected from scams.</li>
+            <li>To reply to your messages and improve the site.</li>
+        </ul>
+        <p>We do not sell your personal information.</p>
+
+        <h2>4. Sharing</h2>
+        <p>Organization names and the details of a listing are public. Your personal details are not shown to other
+            users. We may share information when the law requires it, or to protect students from fraud.</p>
+
+        <h2>5. Where your data is kept</h2>
+        <p>This version of StudentHub is a prototype, so account information is stored in your own browser on your
+            device rather than on an online server. Clearing your browser data removes it. When StudentHub moves to a
+            live server, your data will be stored securely there and this policy will be updated.</p>
+
+        <h2>6. Keeping it safe</h2>
+        <p>Passwords are never stored as plain text. No system is completely secure, so please use a strong, unique
+            password and sign out on shared devices.</p>
+
+        <h2>7. Your choices</h2>
+        <ul>
+            <li>You can ask to see, correct or delete the information we hold about you.</li>
+            <li>You can stop receiving messages from us at any time.</li>
+            <li>You can sign out whenever you like; choosing "Keep me signed in" only keeps you signed in on that
+                device.</li>
+        </ul>
+
+        <h2>8. Children</h2>
+        <p>StudentHub is for tertiary students and is not meant for children under 16.</p>
+
+        <h2>9. Changes</h2>
+        <p>We may update this policy and will change the date at the top when we do.</p>
+
+        <h2>10. Contact</h2>
+        <p>For any privacy question or request, email <a href="mailto:samakanji06@gmail.com">samakanji06@gmail.com</a>
+            or write to us at 12 Ring Road, Ibadan, Oyo State, Nigeria.</p>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h3>StudentHub</h3>
+                <p>Connecting Nigerian students to real SIWES and internship opportunities all in one place.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="termsofservice.html">Terms of Service</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 StudentHub. Built for Nigerian tertiary students.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+    <script src="nav.js"></script>
 </body>
 
 </html>

@@ -4,86 +4,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="styles.css">
+
     <title>Terms of Service — StudentHub</title>
 </head>
 
 <body>
     <nav>
-        <h3>StudentHub</h3>
-        <div class="navi">
+        <div class="nav-bar">
+            <h3 class="logo">🎓StudentHub</h3>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="nav-menu" id="navMenu">
             <div class="nav-links">
                 <a href="index.html">Home</a>
-                <a href="find-opportunities.html">Find Opportunities</a>
+                <a href="find.html">Find Opportunities</a>
                 <a href="saved.html">Saved</a>
-                <a href="post-opportunity.html">Post Opportunities</a>
-                <a href="#about">About</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+                <a href="index.html#about">About</a>
                 <a href="contact.html">Contact</a>
             </div>
-            <div class="nav-two">
+
+            <div class="nav-two" id="navAuth">
                 <a href="login.html" class="login">Login</a>
                 <a href="signup.html" class="signup">SignUp</a>
             </div>
         </div>
     </nav>
-    <hr>
 
-    <div class="legal-page">
+    <div class="page-head">
+        <span class="eyebrow">Legal</span>
         <h1>Terms of Service</h1>
-        <p class="legal-updated">Last updated: January 2026</p>
-
-        <div class="legal-block">
-            <h3>1. Acceptance of Terms</h3>
-            <p>By accessing or using StudentHub, you agree to be bound by these Terms of Service. If you do not agree,
-                please do not use the platform.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>2. Purpose of the Platform</h3>
-            <p>StudentHub is a platform designed to help Nigerian tertiary students discover SIWES and internship
-                opportunities. We provide information and connect students with organizations, but we do not guarantee
-                placement or acceptance by any organization.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>3. User Accounts</h3>
-            <p>You are responsible for maintaining the confidentiality of your account credentials and for all
-                activities that occur under your account. Provide accurate and complete information when creating an
-                account.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>4. Organization Submissions</h3>
-            <p>Organizations posting opportunities are responsible for the accuracy of the information they submit.
-                StudentHub reserves the right to remove any listing that is misleading, fraudulent, or violates these
-                terms.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>5. Prohibited Conduct</h3>
-            <p>Users may not post false information, impersonate others, or use the platform for any unlawful purpose.
-                Any misuse may result in suspension or termination of your account.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>6. Limitation of Liability</h3>
-            <p>StudentHub is not responsible for the outcome of any application, interaction, or placement arranged
-                through the platform. We act as a connector, not a guarantor of opportunities.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>7. Changes to These Terms</h3>
-            <p>We may update these Terms of Service from time to time. Continued use of the platform after changes are
-                posted constitutes acceptance of the updated terms.</p>
-        </div>
-
-        <div class="legal-block">
-            <h3>8. Contact Us</h3>
-            <p>If you have questions about these Terms, please reach out via our <a href="contact.html">Contact
-                    page</a>.</p>
-        </div>
+        <p>Last updated: November 2026</p>
     </div>
 
+    <div class="legal">
+        <h2>1. About StudentHub</h2>
+        <p>StudentHub is a free platform that helps Nigerian tertiary students find SIWES, internship, scholarship and
+            grant opportunities, and helps organizations reach those students. By creating an account or using the site,
+            you agree to these Terms of Service.</p>
+
+        <h2>2. Accounts</h2>
+        <ul>
+            <li>You must give accurate information when you sign up and keep your password private.</li>
+            <li>You are responsible for everything that happens under your account.</li>
+            <li>Organizations must provide a genuine CAC registration number. We may verify it and may refuse or remove
+                any account that is not genuine.</li>
+        </ul>
+
+        <h2>3. For students</h2>
+        <ul>
+            <li>StudentHub is free for students. Browsing, saving and applying never costs money on our side.</li>
+            <li>Some organizations may charge a fee for their programme. Listings that charge a fee say so clearly,
+                together with the amount and the reason. Think carefully before paying anyone, and never pay for a
+                "guaranteed" placement.</li>
+            <li>We screen listings, but we do not guarantee any opportunity, placement, or outcome, and we are not a
+                party to the arrangement between you and an organization.</li>
+        </ul>
+
+        <h2>4. For organizations</h2>
+        <ul>
+            <li>Only verified organizations may post. Every listing is screened before it is published, and we may
+                reject, hold or take down a listing at any time.</li>
+            <li>Your listing must be accurate and lawful. It must not be misleading, discriminatory, or a scam, and it
+                must not ask students for money without clearly saying so.</li>
+            <li>You must not use student contact details for anything other than the opportunity they applied for.</li>
+        </ul>
+
+        <h2>5. What you must not do</h2>
+        <ul>
+            <li>Post false, fraudulent or harmful content.</li>
+            <li>Pretend to be another person or organization.</li>
+            <li>Try to break, overload or gain unauthorized access to the site or other accounts.</li>
+            <li>Copy listings in bulk or use the site for spam.</li>
+        </ul>
+
+        <h2>6. Content</h2>
+        <p>You own what you post, but you give StudentHub permission to display it on the site so the service can work.
+            You promise you have the right to post it.</p>
+
+        <h2>7. Our responsibility</h2>
+        <p>We work to keep StudentHub accurate and available, but it is provided "as it is". To the extent the law
+            allows, StudentHub is not responsible for losses that result from an opportunity, an organization, or a
+            listing found on the site.</p>
+
+        <h2>8. Ending your account</h2>
+        <p>You can stop using StudentHub at any time. We may suspend or close accounts that break these terms.</p>
+
+        <h2>9. Changes</h2>
+        <p>We may update these terms from time to time. If you keep using StudentHub after a change, you accept the new
+            terms.</p>
+
+        <h2>10. Contact</h2>
+        <p>Questions about these terms? Email <a href="mailto:samakanji06@gmail.com">samakanji06@gmail.com</a> or write
+            to us at 12 Ring Road, Ibadan, Oyo State, Nigeria.</p>
+
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h3>StudentHub</h3>
+                <p>Connecting Nigerian students to real SIWES and internship opportunities all in one place.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="find.html">Find Opportunities</a>
+                <a href="saved.html">Saved</a>
+                <a href="postopportunities.html">Post Opportunities</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="index.html#about">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="termsofservice.html">Terms of Service</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 StudentHub. Built for Nigerian tertiary students.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+    <script src="nav.js"></script>
 </body>
 
 </html>
